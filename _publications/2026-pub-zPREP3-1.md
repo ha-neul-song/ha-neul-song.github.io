@@ -1,5 +1,5 @@
 ---
-title:          "Deep learning-enhanced diffusion MRI improves connectome-guided targeting for deep brain stimulation"
+title:          "Deep learning-enhanced diffusion MRI can improve connectome-guided brain stimulation targeting for depression"
 date:           2028-07-01 00:01:00 
 selected:       false
 pub:            
@@ -7,7 +7,7 @@ pub_date:       in prep
 
 authors:
   - Song, H. N.
-  - Shin, J., Kopell, B. H., Figee, M., Banerjee, S., Mayberg, H. S., Choi, K. S.
+  - Lebel, R. M., Shin, J., Kopell, B. H., Gross, R. E., Figee, M., Riva-Posse, P., Chen, G., Cha, J., Mayberg, H. S., Choi, K. S.
    
 pub_last: >
   <span class="badge badge-pill badge-publication badge-success">First Author</span>
